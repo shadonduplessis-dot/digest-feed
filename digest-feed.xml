@@ -5,71 +5,8 @@
     <link>https://github.com/shadonduplessis-dot/digest-feed</link>
     <description>Curated reading: AI &amp; geopolitics, chips, film &amp; streaming, South African rugby</description>
     <language>en</language>
-    <lastBuildDate>Mon, 16 Nov 2026 07:07:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 07:02:26 +0000</lastBuildDate>
       <item>
-      <title>Hot Chips 2026: Micron warns HBM wafer penalty is widening with every generation</title>
-      <link>https://www.tomshardware.com/tech-industry/semiconductors/micron-says-the-silicon-gap-between-hbm-and-ddr5-is-widening-with-every-generation</link>
-      <guid isPermaLink="true">https://www.tomshardware.com/tech-industry/semiconductors/micron-says-the-silicon-gap-between-hbm-and-ddr5-is-widening-with-every-generation</guid>
-      <category>Chip Manufacturing</category>
-      <source>Tom's Hardware</source>
-      <description>Covers a Micron talk on how much more wafer area high-bandwidth memory consumes than standard DRAM and why that gap is growing. Connects it to memory pricing and supply tightness.</description>
-      <pubDate>Mon, 19 Oct 2026 06:18:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chip Industry Week In Review</title>
-      <link>https://semiengineering.com/chip-industry-week-in-review-159/</link>
-      <guid isPermaLink="true">https://semiengineering.com/chip-industry-week-in-review-159/</guid>
-      <category>Chip Manufacturing</category>
-      <source>Semiconductor Engineering</source>
-      <description>Weekly roundup spanning a packaging interposer deal between TSMC and GlobalFoundries, silicon carbide funding, nanoimprint and hyper-NA lithography developments, and industry sales and policy news.</description>
-      <pubDate>Mon, 19 Oct 2026 06:18:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>How the Streamers Stack Up in Subscribers, Revenue and Profits</title>
-      <link>https://www.thewrap.com/industry-news/business/netflix-disney-warner-bros-paramount-subscribers-revenue-profits-august-2026/</link>
-      <guid isPermaLink="true">https://www.thewrap.com/industry-news/business/netflix-disney-warner-bros-paramount-subscribers-revenue-profits-august-2026/</guid>
-      <category>Film &amp; Streaming</category>
-      <source>TheWrap</source>
-      <description>Side-by-side comparison of the major studios' streaming businesses using their latest quarterly figures for revenue, profit and subscribers. Also notes the status of the pending Paramount-Warner Bros. Discovery merger.</description>
-      <pubDate>Mon, 19 Oct 2026 06:18:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Box Office Is Back. Now Comes the War Over Who Gets the Upside</title>
-      <link>https://theankler.com/box-office-is-back-now-comes-the-war-over-who-gets-the-upside/</link>
-      <guid isPermaLink="true">https://theankler.com/box-office-is-back-now-comes-the-war-over-who-gets-the-upside/</guid>
-      <category>Film &amp; Streaming</category>
-      <source>The Ankler</source>
-      <description>Explains how talent profit participation, studio fees and streaming bonuses work as theatrical revenue recovers. Uses a low-budget hit as a case study in who gets paid when a film succeeds.</description>
-      <pubDate>Mon, 19 Oct 2026 06:18:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Netflix Is Out-Lobbying All of Hollywood</title>
-      <link>https://puck.news/netflix-is-out-lobbying-the-rest-of-hollywood-combined/</link>
-      <guid isPermaLink="true">https://puck.news/netflix-is-out-lobbying-the-rest-of-hollywood-combined/</guid>
-      <category>Film &amp; Streaming</category>
-      <source>Puck</source>
-      <description>Data-driven look at 27 years of federal lobbying filings by the film industry, finding Netflix now outspends the MPA in Washington. Examines what each is lobbying for.</description>
-      <pubDate>Mon, 19 Oct 2026 06:18:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Stormers 49-12 Bristol Bears: Likely lads give Pat Lam's young side a lesson in finishing</title>
-      <link>https://www.therugbypaper.co.uk/all/domestic-club-rugby-union/epcr-champions-cup/495316/likely-lads-give-bears-lesson-in-finishing-ish-n/</link>
-      <guid isPermaLink="true">https://www.therugbypaper.co.uk/all/domestic-club-rugby-union/epcr-champions-cup/495316/likely-lads-give-bears-lesson-in-finishing-ish-n/</guid>
-      <category>South African Rugby</category>
-      <source>The Rugby Paper</source>
-      <description>Match report on the Stormers' bonus-point Champions Cup win over a young Bristol side in Cape Town, the most recent Stormers match. Notes Bristol's promise and their defensive lapses.</description>
-      <pubDate>Mon, 19 Oct 2026 06:18:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lions' bravery in France speaks louder than Champions Cup defeat after Hyron Andrews' death</title>
-      <link>https://iol.co.za/sport/rugby/urc/2026-10-18-lions-bravery-in-france-speaks-louder-than-champions-cup-defeat-after-hyron-andrews-death/</link>
-      <guid isPermaLink="true">https://iol.co.za/sport/rugby/urc/2026-10-18-lions-bravery-in-france-speaks-louder-than-champions-cup-defeat-after-hyron-andrews-death/</guid>
-      <category>South African Rugby</category>
-      <source>IOL</source>
-      <description>Opinion piece on the Lions' Champions Cup debut against La Rochelle, played after the death of lock Hyron Andrews, and the team's response on the day.</description>
-      <pubDate>Mon, 19 Oct 2026 06:18:53 +0000</pubDate>
-    </item>
-    <item>
       <title>State of the URC: Wounded locals await Sharks, Lions</title>
       <link>https://www.sarugbymag.co.za/state-urc-wounded-locals-await-sharks-lions/</link>
       <guid isPermaLink="true">https://www.sarugbymag.co.za/state-urc-wounded-locals-await-sharks-lions/</guid>
@@ -1805,6 +1742,69 @@
       <source url="https://www.timeslive.co.za/sport/rugby/2026-11-15-no-excuses-says-erasmus-on-boks-defeat-to-france/">TimesLive</source>
       <description>Post-match assessment from Erasmus and Kolisi on discipline and missed chances, plus how results elsewhere affect the Boks' Nations Championship hopes ahead of Ireland.</description>
       <pubDate>Mon, 16 Nov 2026 07:07:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Export Controls on Remote Access: The Implications for Industry and Competition with China</title>
+      <link>https://www.csis.org/analysis/new-export-controls-remote-access-implications-industry-and-competition-china</link>
+      <guid isPermaLink="true">https://www.csis.org/analysis/new-export-controls-remote-access-implications-industry-and-competition-china</guid>
+      <category>AI &amp; Geopolitics</category>
+      <source url="https://www.csis.org/analysis/new-export-controls-remote-access-implications-industry-and-competition-china">CSIS</source>
+      <description>Q&amp;A on the new Commerce interim rule that requires licenses for remote access to large-scale compute by China-based users and adds licensing for several Southeast Asian countries and Brazil. The authors weigh the likely short-term drag on Chinese AI against rerouting and loophole risks.</description>
+      <pubDate>Mon, 23 Nov 2026 07:02:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why America's Chip Controls Are No Longer Sufficient</title>
+      <link>https://americanaffairsjournal.org/2026/11/why-americas-chip-controls-are-no-longer-sufficient/</link>
+      <guid isPermaLink="true">https://americanaffairsjournal.org/2026/11/why-americas-chip-controls-are-no-longer-sufficient/</guid>
+      <category>AI &amp; Geopolitics</category>
+      <source url="https://americanaffairsjournal.org/2026/11/why-americas-chip-controls-are-no-longer-sufficient/">American Affairs Journal</source>
+      <description>Essay arguing that hardware export controls rest on a compute-decides-everything premise that open-weight Chinese models are eroding. It contends the contest is shifting toward deployment, adoption and industrial capacity, with controls kept as a chokepoint tool.</description>
+      <pubDate>Mon, 23 Nov 2026 07:02:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Does the Nvidia turmoil spell trouble for the Gulf's AI ambitions?</title>
+      <link>https://fortune.com/2026/11/18/does-the-nvidia-turmoil-spell-trouble-for-the-gulfs-ai-ambitions/</link>
+      <guid isPermaLink="true">https://fortune.com/2026/11/18/does-the-nvidia-turmoil-spell-trouble-for-the-gulfs-ai-ambitions/</guid>
+      <category>AI &amp; Geopolitics</category>
+      <source url="https://fortune.com/2026/11/18/does-the-nvidia-turmoil-spell-trouble-for-the-gulfs-ai-ambitions/">Fortune</source>
+      <description>Looks at how Gulf AI buildout plans depend on Nvidia supply and Washington's licensing decisions amid leadership upheaval at the chipmaker. Analysts quoted expect existing deals to hold while export policy stays the main constraint.</description>
+      <pubDate>Mon, 23 Nov 2026 07:02:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>TSMC, Samsung Reportedly Pause China Consumer Chip Shipments Under New U.S. Rules; 16nm Orders Affected</title>
+      <link>https://trendforce.com/news/2026/11/20/news-tsmc-samsung-reportedly-pause-china-consumer-chip-shipments-under-new-u-s-rules-16nm-orders-affected</link>
+      <guid isPermaLink="true">https://trendforce.com/news/2026/11/20/news-tsmc-samsung-reportedly-pause-china-consumer-chip-shipments-under-new-u-s-rules-16nm-orders-affected</guid>
+      <category>Chip Manufacturing</category>
+      <source url="https://trendforce.com/news/2026/11/20/news-tsmc-samsung-reportedly-pause-china-consumer-chip-shipments-under-new-u-s-rules-16nm-orders-affected">TrendForce</source>
+      <description>Reports that the two foundries have paused some shipments to Chinese customers while seeking licenses, with orders at 16nm and below affected. Covers how the removal of exemptions reaches non-AI chips and tightens customer screening.</description>
+      <pubDate>Mon, 23 Nov 2026 07:02:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Springboks player ratings: Marco van Staden's 'brain fade' proves costly as Bomb Squad implodes</title>
+      <link>https://www.planetrugby.com/news/springboks-player-ratings-marco-van-stadens-brain-fade-proves-costly-as-bomb-squad-implodes</link>
+      <guid isPermaLink="true">https://www.planetrugby.com/news/springboks-player-ratings-marco-van-stadens-brain-fade-proves-costly-as-bomb-squad-implodes</guid>
+      <category>South African Rugby</category>
+      <source url="https://www.planetrugby.com/news/springboks-player-ratings-marco-van-stadens-brain-fade-proves-costly-as-bomb-squad-implodes">Planet Rugby</source>
+      <description>Player-by-player marks for the Springboks' 20-17 Nations Championship loss to Ireland in Dublin. Focuses on the late red card and the bench's impact, with Marx and Nche rated highest.</description>
+      <pubDate>Mon, 23 Nov 2026 07:02:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ireland 20-17 South Africa: Springboks downed as Andy Farrell's side hold on for big victory in Nations Championship</title>
+      <link>https://www.skysports.com/rugby-union/news/13614348/ireland-20-17-south-africa-springboks-downed-as-andy-farrells-side-hold-on-for-big-victory-in-nations-championship</link>
+      <guid isPermaLink="true">https://www.skysports.com/rugby-union/news/13614348/ireland-20-17-south-africa-springboks-downed-as-andy-farrells-side-hold-on-for-big-victory-in-nations-championship</guid>
+      <category>South African Rugby</category>
+      <source url="https://www.skysports.com/rugby-union/news/13614348/ireland-20-17-south-africa-springboks-downed-as-andy-farrells-side-hold-on-for-big-victory-in-nations-championship">Sky Sports</source>
+      <description>Match report on Ireland's three-point win over the Boks at the Aviva Stadium, led by two first-half tries from Baloucoune. Notes South Africa's limited time in front and a blunt backline attack.</description>
+      <pubDate>Mon, 23 Nov 2026 07:02:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rassie-less Boks lose to Ireland, but make Nations Championship final</title>
+      <link>https://supersport.com/rugby/news/d29993a4-04f2-4160-b848-1e84fcd03d7d/south-africa-reach-nations-champs-final-despite-ireland-defeat</link>
+      <guid isPermaLink="true">https://supersport.com/rugby/news/d29993a4-04f2-4160-b848-1e84fcd03d7d/south-africa-reach-nations-champs-final-despite-ireland-defeat</guid>
+      <category>South African Rugby</category>
+      <source url="https://supersport.com/rugby/news/d29993a4-04f2-4160-b848-1e84fcd03d7d/south-africa-reach-nations-champs-final-despite-ireland-defeat">SuperSport</source>
+      <description>Analysis of how the losing bonus point still sends the Boks to the final against France. Questions the lack of a plan B in attack and the fly-half's game management, with the Erasmus ban as context.</description>
+      <pubDate>Mon, 23 Nov 2026 07:02:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
