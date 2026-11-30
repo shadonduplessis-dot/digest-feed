@@ -5,79 +5,7 @@
     <link>https://github.com/shadonduplessis-dot/digest-feed</link>
     <description>Curated reading: AI &amp; geopolitics, chips, film &amp; streaming, South African rugby</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 07:02:26 +0000</lastBuildDate>
-      <item>
-      <title>State of the URC: Wounded locals await Sharks, Lions</title>
-      <link>https://www.sarugbymag.co.za/state-urc-wounded-locals-await-sharks-lions/</link>
-      <guid isPermaLink="true">https://www.sarugbymag.co.za/state-urc-wounded-locals-await-sharks-lions/</guid>
-      <category>South African Rugby</category>
-      <source>SA Rugby magazine</source>
-      <description>Early-season check on the four South African URC sides after round two, with the standings picture and a look ahead to the first local derbies.</description>
-      <pubDate>Mon, 19 Oct 2026 06:18:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI Breakout Capacity: A Middle-Power Path Between Racing and Dependence</title>
-      <link>https://carnegieendowment.org/research/2026/09/artificial-intelligence-ai-development-breakout-germany-india-japan-uk-middle-power</link>
-      <guid isPermaLink="true">https://carnegieendowment.org/research/2026/09/artificial-intelligence-ai-development-breakout-germany-india-japan-uk-middle-power</guid>
-      <category>AI &amp; Geopolitics</category>
-      <source>Carnegie Endowment</source>
-      <description>Carnegie paper on how countries without their own frontier AI labs, such as Germany, India and the UK, can hedge against losing access to American or Chinese models. It proposes keeping the legal authority and latent resources to mount a rapid catch-up push while staying aligned with a major supplier.</description>
-      <pubDate>Tue, 20 Oct 2026 06:36:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Great Compute Reckoning: Record Chip Profits Collide with the Rising Cost of Artificial Intelligence</title>
-      <link>https://www.faf.ae/home/2026/10/16/the-great-compute-reckoning-record-chip-profits-collide-with-the-rising-cost-of-artificial-intelligence</link>
-      <guid isPermaLink="true">https://www.faf.ae/home/2026/10/16/the-great-compute-reckoning-record-chip-profits-collide-with-the-rising-cost-of-artificial-intelligence</guid>
-      <category>AI &amp; Geopolitics</category>
-      <source>Foreign Affairs Forum</source>
-      <description>Commentary arguing that booming chipmaker earnings sit alongside growing strain in the credit and valuation side of the AI buildout. It frames chip supply, power, financing and geopolitics as increasingly linked.</description>
-      <pubDate>Tue, 20 Oct 2026 06:36:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ten National AI Strategies Compared: Who Is Building, Who Is Stuck</title>
-      <link>https://theaiinsider.tech/2026/10/19/ten-national-ai-strategies-compared-who-is-building-who-is-stuck/</link>
-      <guid isPermaLink="true">https://theaiinsider.tech/2026/10/19/ten-national-ai-strategies-compared-who-is-building-who-is-stuck/</guid>
-      <category>AI &amp; Geopolitics</category>
-      <source>The AI Insider</source>
-      <description>Side-by-side look at the AI strategies of ten countries and regions, including Canada, the UK, the EU, Singapore, the UAE, Japan and South Korea. The common finding is that research foundations are in place but broad adoption across business and government lags.</description>
-      <pubDate>Tue, 20 Oct 2026 06:36:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Global 300mm Fab Equipment Spending to Reach $227 Billion in 2029 as Buildout Accelerates, SEMI Projects</title>
-      <link>https://www.semi.org/en/semi-press-release/global-300mm-fab-equipment-spending-to-reach-227-billion-in-2029-as-buildout-accelerates-semi-projects</link>
-      <guid isPermaLink="true">https://www.semi.org/en/semi-press-release/global-300mm-fab-equipment-spending-to-reach-227-billion-in-2029-as-buildout-accelerates-semi-projects</guid>
-      <category>Chip Manufacturing</category>
-      <source>SEMI</source>
-      <description>Industry-group forecast of worldwide 300mm fab equipment spending, with a steep 2026 increase and continued double-digit growth through 2029. It also counts new fab construction starts by year, including several in the United States.</description>
-      <pubDate>Tue, 20 Oct 2026 06:36:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Japan to Inject Additional 400 Billion Yen Into Chipmaker Rapidus</title>
-      <link>https://en.sedaily.com/international/2026/10/20/japan-to-inject-additional-400-billion-yen-into-chipmaker</link>
-      <guid isPermaLink="true">https://en.sedaily.com/international/2026/10/20/japan-to-inject-additional-400-billion-yen-into-chipmaker</guid>
-      <category>Chip Manufacturing</category>
-      <source>Seoul Economic Daily</source>
-      <description>Report on a fresh round of Japanese government equity for Rapidus, lifting total state backing. The money is meant to strengthen the balance sheet so the company can borrow heavily to scale 2nm production in Hokkaido.</description>
-      <pubDate>Tue, 20 Oct 2026 06:36:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Commentary: Samsung's US 2nm ramp faces no room for error</title>
-      <link>https://www.digitimes.com/news/a20261020PD218/samsung-2nm-fab-texas-production-tesla.html</link>
-      <guid isPermaLink="true">https://www.digitimes.com/news/a20261020PD218/samsung-2nm-fab-texas-production-tesla.html</guid>
-      <category>Chip Manufacturing</category>
-      <source>DIGITIMES</source>
-      <description>Commentary on whether Samsung's Taylor, Texas fab can reach volume 2nm production and narrow its gap with TSMC. It ties the outlook to anchor-customer timing, including Tesla and possible Broadcom orders. Partly paywalled.</description>
-      <pubDate>Tue, 20 Oct 2026 06:36:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>It's True: Streamers Really Do Fire Executives Far Faster Than Studios</title>
-      <link>https://puck.news/why-streaming-jobs-dont-last-crunching-the-numbers/</link>
-      <guid isPermaLink="true">https://puck.news/why-streaming-jobs-dont-last-crunching-the-numbers/</guid>
-      <category>Film &amp; Streaming</category>
-      <source>Puck</source>
-      <description>Data analysis of more than a thousand senior executive appointments at streaming services and legacy studios to compare how long leaders last. It uses Netflix's recent leadership exits as the jumping-off point.</description>
-      <pubDate>Tue, 20 Oct 2026 06:36:17 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 07:03:12 +0000</lastBuildDate>
     <item>
       <title>The Skydance Film Enigma: How Do Paramount and Warner Bros. Coexist?</title>
       <link>https://www.thewrap.com/creative-content/movies/skydance-film-paramount-warner-bros-explained-how-it-works/</link>
@@ -1805,6 +1733,78 @@
       <source url="https://supersport.com/rugby/news/d29993a4-04f2-4160-b848-1e84fcd03d7d/south-africa-reach-nations-champs-final-despite-ireland-defeat">SuperSport</source>
       <description>Analysis of how the losing bonus point still sends the Boks to the final against France. Questions the lack of a plan B in attack and the fly-half's game management, with the Erasmus ban as context.</description>
       <pubDate>Mon, 23 Nov 2026 07:02:26 +0000</pubDate>
+    </item>
+      <item>
+      <title>The Remote Access Rule Buys Six Months of Compute Lead</title>
+      <link>https://www.chinatalk.media/p/the-remote-access-rule-will-slow</link>
+      <guid isPermaLink="true">https://www.chinatalk.media/p/the-remote-access-rule-will-slow</guid>
+      <category>AI &amp; Geopolitics</category>
+      <source url="https://www.chinatalk.media/p/the-remote-access-rule-will-slow">ChinaTalk</source>
+      <description>Models how much the new US Commerce rule on remote cloud access to advanced chips could slow Chinese frontier compute, estimating roughly a six-month delay by 2028 if enforced. Also weighs leakage through intermediaries, likely Chinese countermoves, and BIS staffing and funding limits.</description>
+      <pubDate>Mon, 30 Nov 2026 07:03:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Europe's AI sovereignty push: Lots of cloud, not much silver lining</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120</link>
+      <guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120</guid>
+      <category>AI &amp; Geopolitics</category>
+      <source url="https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120">The Register</source>
+      <description>Uses Gartner forecasts and interviews to argue that Europe's IT spending growth lags North America and China, limiting its tech-sovereignty ambitions. Looks at which segments are growing fastest and why Europe is likely to keep relying on AI built elsewhere.</description>
+      <pubDate>Mon, 30 Nov 2026 07:03:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>TSMC gives a sneak peek at AI Design Kit: Agentic AI with foundry expertise</title>
+      <link>https://www.tomshardware.com/tech-industry/semiconductors/tsmc-gives-a-sneap-peak-at-ai-design-kit-agentic-ai-with-foundry-expertise</link>
+      <guid isPermaLink="true">https://www.tomshardware.com/tech-industry/semiconductors/tsmc-gives-a-sneap-peak-at-ai-design-kit-agentic-ai-with-foundry-expertise</guid>
+      <category>Chip Manufacturing</category>
+      <source url="https://www.tomshardware.com/tech-industry/semiconductors/tsmc-gives-a-sneap-peak-at-ai-design-kit-agentic-ai-with-foundry-expertise">Tom's Hardware</source>
+      <description>Covers TSMC's new kit that feeds process data to AI agents to help with physical chip implementation, set against the sharply rising design-rule complexity of N3P, N2P and A14. Notes its limits and the risk of deepening customer lock-in to TSMC.</description>
+      <pubDate>Mon, 30 Nov 2026 07:03:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Samsung Establishes Dedicated Packaging Units at Foundries and R&amp;D Centers to Strengthen AI Chip Turnkey Competitiveness</title>
+      <link>https://en.edaily.co.kr/news/eda202611275175/</link>
+      <guid isPermaLink="true">https://en.edaily.co.kr/news/eda202611275175/</guid>
+      <category>Chip Manufacturing</category>
+      <source url="https://en.edaily.co.kr/news/eda202611275175/">Edaily</source>
+      <description>Reports that Samsung has created advanced-packaging development teams in its foundry business and research institute as AI chip competition shifts toward packaging. Includes Counterpoint Q3 data showing TSMC widening its foundry share lead over Samsung.</description>
+      <pubDate>Mon, 30 Nov 2026 07:03:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>'Hunger Games' Crosses $200 Million in U.S. as 'Hexed' Struggles at Thanksgiving Box Office</title>
+      <link>https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-200-million-in-u-s-as-hexed-struggles-at-thanksgiving-box-office/</link>
+      <guid isPermaLink="true">https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-200-million-in-u-s-as-hexed-struggles-at-thanksgiving-box-office/</guid>
+      <category>Film &amp; Streaming</category>
+      <source url="https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-200-million-in-u-s-as-hexed-struggles-at-thanksgiving-box-office/">TheWrap</source>
+      <description>Breaks down the Thanksgiving frame: Lionsgate's Hunger Games prequel leads and passes $200M domestic, while Disney's costly original animation Hexed opens soft, compared against Wish. Also sizes the overall holiday weekend against last year's total.</description>
+      <pubDate>Mon, 30 Nov 2026 07:03:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why the Springboks' final performance will put the 2026 season into perspective</title>
+      <link>https://www.dailymaverick.co.za/article/2026-11-25-why-the-springboks-final-performance-will-put-the-2026-season-into-perspective/</link>
+      <guid isPermaLink="true">https://www.dailymaverick.co.za/article/2026-11-25-why-the-springboks-final-performance-will-put-the-2026-season-into-perspective/</guid>
+      <category>South African Rugby</category>
+      <source url="https://www.dailymaverick.co.za/article/2026-11-25-why-the-springboks-final-performance-will-put-the-2026-season-into-perspective/">Daily Maverick</source>
+      <description>Pre-final assessment of the Springboks' 2026 season, comparing this year's win rate and squad rotation with 2024 and 2025. Argues the Nations Championship final against France would test whether the side could recover from a run of defeats.</description>
+      <pubDate>Mon, 30 Nov 2026 07:03:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>France prevail in gripping Nations Championship final over Springboks</title>
+      <link>https://www.rugbypass.com/news/france-prevail-in-gripping-nations-championship-final-over-springboks/</link>
+      <guid isPermaLink="true">https://www.rugbypass.com/news/france-prevail-in-gripping-nations-championship-final-over-springboks/</guid>
+      <category>South African Rugby</category>
+      <source url="https://www.rugbypass.com/news/france-prevail-in-gripping-nations-championship-final-over-springboks/">RugbyPass</source>
+      <description>Match report of the Nations Championship final at Twickenham on 29 November, which France won 40-34 after leading 20-3 at the break. Traces the Springbok second-half fightback, the cards and the last-minute French try.</description>
+      <pubDate>Mon, 30 Nov 2026 07:03:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Springboks player ratings: Sacha Feinberg-Mngomezulu and replacements shine in heartbreaking defeat to France</title>
+      <link>https://www.planetrugby.com/news/springboks-player-ratings-sacha-feinberg-mngomezulu-and-replacements-shine-in-heartbreaking-defeat-to-france</link>
+      <guid isPermaLink="true">https://www.planetrugby.com/news/springboks-player-ratings-sacha-feinberg-mngomezulu-and-replacements-shine-in-heartbreaking-defeat-to-france</guid>
+      <category>South African Rugby</category>
+      <source url="https://www.planetrugby.com/news/springboks-player-ratings-sacha-feinberg-mngomezulu-and-replacements-shine-in-heartbreaking-defeat-to-france">Planet Rugby</source>
+      <description>Player-by-player Springbok ratings from the 40-34 Nations Championship final loss to France on 29 November, singling out the flyhalf and the bench as standouts.</description>
+      <pubDate>Mon, 30 Nov 2026 07:03:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
