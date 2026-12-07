@@ -5,70 +5,7 @@
     <link>https://github.com/shadonduplessis-dot/digest-feed</link>
     <description>Curated reading: AI &amp; geopolitics, chips, film &amp; streaming, South African rugby</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:03:12 +0000</lastBuildDate>
-    <item>
-      <title>The Skydance Film Enigma: How Do Paramount and Warner Bros. Coexist?</title>
-      <link>https://www.thewrap.com/creative-content/movies/skydance-film-paramount-warner-bros-explained-how-it-works/</link>
-      <guid isPermaLink="true">https://www.thewrap.com/creative-content/movies/skydance-film-paramount-warner-bros-explained-how-it-works/</guid>
-      <category>Film &amp; Streaming</category>
-      <source>TheWrap</source>
-      <description>Analysis of how the combined Skydance-run company plans to operate two film studios and an unusually large release slate. It weighs the debt load and cost-cutting targets against sources' doubts that the output can be sustained.</description>
-      <pubDate>Tue, 20 Oct 2026 06:36:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Paramount Stock CRUSHED After Merger with Warner Discovery Closes</title>
-      <link>https://www.thebignewsletter.com/p/raises-for-me-layoffs-for-thee-the</link>
-      <guid isPermaLink="true">https://www.thebignewsletter.com/p/raises-for-me-layoffs-for-thee-the</guid>
-      <category>Film &amp; Streaming</category>
-      <source>BIG by Matt Stoller</source>
-      <description>Critical newsletter take on the newly closed Paramount-Warner Bros. Discovery combination, focusing on its debt, falling stock and bond prices and planned layoffs. It also questions whether the streaming strategy can be made profitable.</description>
-      <pubDate>Tue, 20 Oct 2026 06:36:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bulls v Stade Francais: Five takeaways as 'hot' Springboks prospect's hat-trick and Rudolph 'magic' downs Parisians</title>
-      <link>https://www.planetrugby.com/news/bulls-v-stade-francais-five-takeaways-as-hot-springboks-prospects-hat-trick-and-rudolph-magic-downs-parisians</link>
-      <guid isPermaLink="true">https://www.planetrugby.com/news/bulls-v-stade-francais-five-takeaways-as-hot-springboks-prospects-hat-trick-and-rudolph-magic-downs-parisians</guid>
-      <category>South African Rugby</category>
-      <source>Planet Rugby</source>
-      <description>Match analysis of the Bulls' Champions Cup opener at home to Stade Francais, picking out a young Springbok hopeful's three tries and the contribution of Jeandre Rudolph. Written as five key talking points from the win.</description>
-      <pubDate>Tue, 20 Oct 2026 06:36:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Butch: Smith is Lions' secret weapon</title>
-      <link>https://www.sarugbymag.co.za/butch-smith-lions-secret-weapon/</link>
-      <guid isPermaLink="true">https://www.sarugbymag.co.za/butch-smith-lions-secret-weapon/</guid>
-      <category>South African Rugby</category>
-      <source>SA Rugby magazine</source>
-      <description>Former Springbok flyhalf Butch James discusses Lions captain Chris Smith's consistency and the team's forward development. He says the Lions must improve their away record, starting with upcoming URC trips to Scotland.</description>
-      <pubDate>Tue, 20 Oct 2026 06:36:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>China considers export controls on AI, chips</title>
-      <link>https://www.semafor.com/article/10/18/2026/china-mulls-ai-export-rules</link>
-      <guid isPermaLink="true">https://www.semafor.com/article/10/18/2026/china-mulls-ai-export-rules</guid>
-      <category>AI &amp; Geopolitics</category>
-      <source url="https://www.semafor.com/article/10/18/2026/china-mulls-ai-export-rules">Semafor</source>
-      <description>Reports that Beijing is weighing limits on how far its AI models and chips can be sold or deployed abroad. Raises the question of whether such rules would be enforceable or merely a bargaining chip.</description>
-      <pubDate>Wed, 21 Oct 2026 06:21:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump Launches Super Intelligence Force + OpenAI Does More Math</title>
-      <link>https://www.csis.org/podcasts/ai-policy-podcast/trump-launches-super-intelligence-force-openai-does-more-math</link>
-      <guid isPermaLink="true">https://www.csis.org/podcasts/ai-policy-podcast/trump-launches-super-intelligence-force-openai-does-more-math</guid>
-      <category>AI &amp; Geopolitics</category>
-      <source url="https://www.csis.org/podcasts/ai-policy-podcast/trump-launches-super-intelligence-force-openai-does-more-math">CSIS AI Policy Podcast</source>
-      <description>Podcast episode from CSIS discussing the new US government AI initiative and recent OpenAI developments, from a policy angle.</description>
-      <pubDate>Wed, 21 Oct 2026 06:21:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>The World Is Building Sovereign AI, It May Still Be Borrowing Control</title>
-      <link>https://www.eurasiareview.com/11102026-the-world-is-building-sovereign-ai-it-may-still-be-borrowing-control-oped/</link>
-      <guid isPermaLink="true">https://www.eurasiareview.com/11102026-the-world-is-building-sovereign-ai-it-may-still-be-borrowing-control-oped/</guid>
-      <category>AI &amp; Geopolitics</category>
-      <source url="https://www.eurasiareview.com/11102026-the-world-is-building-sovereign-ai-it-may-still-be-borrowing-control-oped/">Eurasia Review</source>
-      <description>Op-ed arguing that owning chips, cloud and models does not give a state real control over AI systems. Proposes practical safeguards such as mapped authority, fallback modes and workable provider switching.</description>
-      <pubDate>Wed, 21 Oct 2026 06:21:28 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 07:02:31 +0000</lastBuildDate>
     <item>
       <title>AI Money Supercharges Semiconductor Research Labs</title>
       <link>https://spectrum.ieee.org/semiconductor-research</link>
@@ -1805,6 +1742,69 @@
       <source url="https://www.planetrugby.com/news/springboks-player-ratings-sacha-feinberg-mngomezulu-and-replacements-shine-in-heartbreaking-defeat-to-france">Planet Rugby</source>
       <description>Player-by-player Springbok ratings from the 40-34 Nations Championship final loss to France on 29 November, singling out the flyhalf and the bench as standouts.</description>
       <pubDate>Mon, 30 Nov 2026 07:03:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>After Jensen Huang's Testimony, Can Washington Stop AI Chip Smuggling?</title>
+      <link>https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling</link>
+      <guid isPermaLink="true">https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling</guid>
+      <category>AI &amp; Geopolitics</category>
+      <source url="https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling">Council on Foreign Relations</source>
+      <description>Assesses what Huang's congressional testimony did and did not reveal about chip diversion to China, and sets out export-control options such as global licensing and closing a domestic loophole.</description>
+      <pubDate>Mon, 07 Dec 2026 07:02:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jensen Huang Just Testified on the Hill: Here's the Map of the Nvidia Scandal</title>
+      <link>https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/</link>
+      <guid isPermaLink="true">https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/</guid>
+      <category>AI &amp; Geopolitics</category>
+      <source url="https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/">War on the Rocks</source>
+      <description>Organizes the Nvidia smuggling and intelligence controversy into areas of concern and argues two questions remain open: what the company knew about diversions and where the chips ended up.</description>
+      <pubDate>Mon, 07 Dec 2026 07:02:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Intel Foundry's Lee: All Three HBM Makers' Chips Validated for Giant AI Packaging</title>
+      <link>https://en.sedaily.com/business/2026/12/04/intel-foundrys-lee-all-three-hbm-makers-chips-validated-for</link>
+      <guid isPermaLink="true">https://en.sedaily.com/business/2026/12/04/intel-foundrys-lee-all-three-hbm-makers-chips-validated-for</guid>
+      <category>Chip Manufacturing</category>
+      <source url="https://en.sedaily.com/business/2026/12/04/intel-foundrys-lee-all-three-hbm-makers-chips-validated-for">Seoul Economic Daily</source>
+      <description>An Intel Foundry executive describes validating high-bandwidth memory from all three major suppliers for very large multi-die packages, with early customer volume reportedly in production. The claims are the company's own.</description>
+      <pubDate>Mon, 07 Dec 2026 07:02:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>SK hynix drops $45 bil.-plus New York chip factory, sources say</title>
+      <link>https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-bil-plus-new-york-chip-factory-sources-say</link>
+      <guid isPermaLink="true">https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-bil-plus-new-york-chip-factory-sources-say</guid>
+      <category>Chip Manufacturing</category>
+      <source url="https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-bil-plus-new-york-chip-factory-sources-say">The Korea Times (Reuters)</source>
+      <description>Reports that Solidigm has shelved a planned NAND fab in upstate New York, citing US equipment-shipment approval trouble tied to a China plant and weak NAND demand.</description>
+      <pubDate>Mon, 07 Dec 2026 07:02:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bulls player ratings: Veteran 'proves his worth' again but Lions take bragging rights</title>
+      <link>https://www.planetrugby.com/news/bulls-player-ratings-veteran-proves-his-worth-again-but-lions-take-bragging-rights</link>
+      <guid isPermaLink="true">https://www.planetrugby.com/news/bulls-player-ratings-veteran-proves-his-worth-again-but-lions-take-bragging-rights</guid>
+      <category>South African Rugby</category>
+      <source url="https://www.planetrugby.com/news/bulls-player-ratings-veteran-proves-his-worth-again-but-lions-take-bragging-rights">Planet Rugby</source>
+      <description>Player-by-player Bulls marks from their 39-30 URC loss to the Lions at Ellis Park on 5 December, with top marks for breakdown and try-scoring work and criticism of several backs.</description>
+      <pubDate>Mon, 07 Dec 2026 07:02:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lions end home drought against Bulls in comeback victory</title>
+      <link>https://www.timeslive.co.za/sport/2026-12-05-lions-end-home-drought-against-bulls-in-comeback-victory/</link>
+      <guid isPermaLink="true">https://www.timeslive.co.za/sport/2026-12-05-lions-end-home-drought-against-bulls-in-comeback-victory/</guid>
+      <category>South African Rugby</category>
+      <source url="https://www.timeslive.co.za/sport/2026-12-05-lions-end-home-drought-against-bulls-in-comeback-victory/">TimesLIVE</source>
+      <description>Match report on the Lions' 39-30 URC win over the Bulls, a second-half comeback that ended a run of home losses to the Bulls, with coach reaction.</description>
+      <pubDate>Mon, 07 Dec 2026 07:02:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>State of the URC: Sweet revenge for Lions, Sharks</title>
+      <link>https://www.sarugbymag.co.za/state-of-the-urc-sweet-revenge-for-lions-sharks/</link>
+      <guid isPermaLink="true">https://www.sarugbymag.co.za/state-of-the-urc-sweet-revenge-for-lions-sharks/</guid>
+      <category>South African Rugby</category>
+      <source url="https://www.sarugbymag.co.za/state-of-the-urc-sweet-revenge-for-lions-sharks/">SA Rugby magazine</source>
+      <description>Round-six review of the South African derbies, covering how the Lions and Sharks wins reshuffled the URC log at the expense of the Bulls and Stormers.</description>
+      <pubDate>Mon, 07 Dec 2026 07:02:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
