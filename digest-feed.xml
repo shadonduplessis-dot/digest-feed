@@ -5,79 +5,7 @@
     <link>https://github.com/shadonduplessis-dot/digest-feed</link>
     <description>Curated reading: AI &amp; geopolitics, chips, film &amp; streaming, South African rugby</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:02:31 +0000</lastBuildDate>
-    <item>
-      <title>AI Money Supercharges Semiconductor Research Labs</title>
-      <link>https://spectrum.ieee.org/semiconductor-research</link>
-      <guid isPermaLink="true">https://spectrum.ieee.org/semiconductor-research</guid>
-      <category>Chip Manufacturing</category>
-      <source url="https://spectrum.ieee.org/semiconductor-research">IEEE Spectrum</source>
-      <description>Looks at how chip and equipment makers are putting billions into private R&amp;D on the back of AI demand, with Applied Materials' new California center as the example. Also covers how AI is used to speed up materials discovery and what it means for startups.</description>
-      <pubDate>Wed, 21 Oct 2026 06:21:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI substrate bottleneck shifts from design to manufacturing</title>
-      <link>https://www.digitimes.com/news/a20261020PD226/substrate-packaging-manufacturing-accelerator-capacity.html</link>
-      <guid isPermaLink="true">https://www.digitimes.com/news/a20261020PD226/substrate-packaging-manufacturing-accelerator-capacity.html</guid>
-      <category>Chip Manufacturing</category>
-      <source url="https://www.digitimes.com/news/a20261020PD226/substrate-packaging-manufacturing-accelerator-capacity.html">DIGITIMES</source>
-      <description>Industry report on advanced-package substrates, where the constraint on AI accelerators is moving from design work to actual production capacity.</description>
-      <pubDate>Wed, 21 Oct 2026 06:21:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Week 42, 2026</title>
-      <link>https://thesemiconductornewsletter.substack.com/p/week-42-2026</link>
-      <guid isPermaLink="true">https://thesemiconductornewsletter.substack.com/p/week-42-2026</guid>
-      <category>Chip Manufacturing</category>
-      <source url="https://thesemiconductornewsletter.substack.com/p/week-42-2026">The Semiconductor Newsletter</source>
-      <description>Weekly roundup spanning lithography and test equipment, record foundry results, silicon carbide supply deals and new packaging power-delivery approaches.</description>
-      <pubDate>Wed, 21 Oct 2026 06:21:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Netflix Revenue, Advertising Slowdown Rattles Wall Street as Growth Concerns Persist</title>
-      <link>https://www.thewrap.com/industry-news/business/netflix-earnings-q3-2026/</link>
-      <guid isPermaLink="true">https://www.thewrap.com/industry-news/business/netflix-earnings-q3-2026/</guid>
-      <category>Film &amp; Streaming</category>
-      <source url="https://www.thewrap.com/industry-news/business/netflix-earnings-q3-2026/">TheWrap</source>
-      <description>Covers Netflix's third-quarter results: a profit beat on roughly $12.9B revenue, but a lowered ad-sales target and softer fourth-quarter growth outlook that pushed the shares down.</description>
-      <pubDate>Wed, 21 Oct 2026 06:21:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hollywood's U.S. Production Share Plunges as Billions in Spending Move Abroad</title>
-      <link>https://eurweb.com/u-s-film-and-tv-production-decline/</link>
-      <guid isPermaLink="true">https://eurweb.com/u-s-film-and-tv-production-decline/</guid>
-      <category>Film &amp; Streaming</category>
-      <source url="https://eurweb.com/u-s-film-and-tv-production-decline/">EURweb</source>
-      <description>Summarizes a union-backed EY study showing the share of studio scripted budgets spent on US shoots falling sharply for both film and TV since 1999. Frames the data in the debate over a federal production tax credit.</description>
-      <pubDate>Wed, 21 Oct 2026 06:21:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>AMC Is Up 83% in 2026 and Cinemark Is Up 68%: Take Profits, or Hold On for the Ride?</title>
-      <link>https://247wallst.com/investing/2026/10/16/amc-is-up-83-in-2026-and-cinemark-is-up-68-take-profits-or-hold-on-for-the-ride/</link>
-      <guid isPermaLink="true">https://247wallst.com/investing/2026/10/16/amc-is-up-83-in-2026-and-cinemark-is-up-68-take-profits-or-hold-on-for-the-ride/</guid>
-      <category>Film &amp; Streaming</category>
-      <source url="https://247wallst.com/investing/2026/10/16/amc-is-up-83-in-2026-and-cinemark-is-up-68-take-profits-or-hold-on-for-the-ride/">24/7 Wall St.</source>
-      <description>Financial look at this year's rally in cinema-chain stocks versus the broader market. Weighs AMC's debt refinancing against its remaining leverage.</description>
-      <pubDate>Wed, 21 Oct 2026 06:21:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Emotional Lions come up short in Champions Cup as tributes paid to Andrews</title>
-      <link>https://www.flashscore.com/news/rugby-union-european-rugby-champions-cup-emotional-lions-come-up-short-in-champions-cup-as-tributes-paid-to-andrews/SIxxAJjI/</link>
-      <guid isPermaLink="true">https://www.flashscore.com/news/rugby-union-european-rugby-champions-cup-emotional-lions-come-up-short-in-champions-cup-as-tributes-paid-to-andrews/SIxxAJjI/</guid>
-      <category>South African Rugby</category>
-      <source url="https://www.flashscore.com/news/rugby-union-european-rugby-champions-cup-emotional-lions-come-up-short-in-champions-cup-as-tributes-paid-to-andrews/SIxxAJjI/">Flashscore</source>
-      <description>Match report on the Lions' 31-14 loss at La Rochelle in their Champions Cup debut, played amid tributes to their late lock Hyron Andrews. La Rochelle led at the break and sealed a bonus point after half-time.</description>
-      <pubDate>Wed, 21 Oct 2026 06:21:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Stormers hand Bristol Bears a Champions Cup reality check</title>
-      <link>https://www.rugbypass.com/news/stormers-hand-bristol-bears-a-champions-cup-reality-check/</link>
-      <guid isPermaLink="true">https://www.rugbypass.com/news/stormers-hand-bristol-bears-a-champions-cup-reality-check/</guid>
-      <category>South African Rugby</category>
-      <source url="https://www.rugbypass.com/news/stormers-hand-bristol-bears-a-champions-cup-reality-check/">RugbyPass</source>
-      <description>Match report on the Stormers' 49-12 Champions Cup opener against Bristol in Cape Town. They scored seven tries despite a red card and a sin-binning.</description>
-      <pubDate>Wed, 21 Oct 2026 06:21:28 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 14 Dec 2026 07:09:43 +0000</lastBuildDate>
     <item>
       <title>Rassie Erasmus Faces Injury Concerns as Key Springboks Stars Become Doubts for End of Year Tour</title>
       <link>https://briefly.co.za/sports/rugby/256502-rassie-erasmus-faces-injury-concerns-key-springboks-stars-doubts-year-tour</link>
@@ -1806,5 +1734,77 @@
       <description>Round-six review of the South African derbies, covering how the Lions and Sharks wins reshuffled the URC log at the expense of the Bulls and Stormers.</description>
       <pubDate>Mon, 07 Dec 2026 07:02:31 +0000</pubDate>
     </item>
-  </channel>
+  <item>
+<title>Pragmatic Interdependence: How the UK Can Navigate Geopolitics in the Age of Advanced AI</title>
+<link>https://carnegieendowment.org/research/2026/12/pragmatic-interdependence-how-the-uk-can-navigate-geopolitics-in-the-age-of-advanced-ai</link>
+<guid isPermaLink="true">https://carnegieendowment.org/research/2026/12/pragmatic-interdependence-how-the-uk-can-navigate-geopolitics-in-the-age-of-advanced-ai</guid>
+<category>AI &amp; Geopolitics</category>
+<source url="https://carnegieendowment.org/research/2026/12/pragmatic-interdependence-how-the-uk-can-navigate-geopolitics-in-the-age-of-advanced-ai">Carnegie Endowment for International Peace</source>
+<description>A policy paper on how the UK, as a middle power in AI, can stay useful to both the US and China without building a fully sovereign stack or merely following. It sets out nine recommendations spanning defence cooperation, verification, capability assessment and infrastructure.</description>
+<pubDate>Mon, 14 Dec 2026 07:09:43 +0000</pubDate>
+</item>
+<item>
+<title>Home, abroad, undersea, or orbit? Building the next generation of frontier AI data centers</title>
+<link>https://www.brookings.edu/articles/home-abroad-undersea-or-orbit-building-the-next-generation-of-frontier-ai-data-centers/</link>
+<guid isPermaLink="true">https://www.brookings.edu/articles/home-abroad-undersea-or-orbit-building-the-next-generation-of-frontier-ai-data-centers/</guid>
+<category>AI &amp; Geopolitics</category>
+<source url="https://www.brookings.edu/articles/home-abroad-undersea-or-orbit-building-the-next-generation-of-frontier-ai-data-centers/">Brookings</source>
+<description>Weighs building frontier AI data centres in the US against siting them abroad, given local opposition and physical security risks. It also assesses hardened, underground, undersea and orbital options and argues for a mix.</description>
+<pubDate>Mon, 14 Dec 2026 07:09:43 +0000</pubDate>
+</item>
+<item>
+<title>VLSI 2026 Roundup: TSMC A16 vs. Intel 18A-P &amp; Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D &amp; Z-Angle DRAM, and More</title>
+<link>https://newsletter.semianalysis.com/p/vlsi2026</link>
+<guid isPermaLink="true">https://newsletter.semianalysis.com/p/vlsi2026</guid>
+<category>Chip Manufacturing</category>
+<source url="https://newsletter.semianalysis.com/p/vlsi2026">SemiAnalysis</source>
+<description>A technical review of VLSI 2026 papers, comparing leading-edge logic processes from TSMC, Intel and Samsung with a focus on backside power delivery. It also covers memory and lithography developments; a long free preview precedes the paid section.</description>
+<pubDate>Mon, 14 Dec 2026 07:09:43 +0000</pubDate>
+</item>
+<item>
+<title>The 2026 Box Office Comeback</title>
+<link>https://puck.news/hollywood/2026/12/the-2026-box-office-comeback</link>
+<guid isPermaLink="true">https://puck.news/hollywood/2026/12/the-2026-box-office-comeback</guid>
+<category>Film &amp; Streaming</category>
+<source url="https://puck.news/hollywood/2026/12/the-2026-box-office-comeback">Puck</source>
+<description>Scott Mendelson looks at where the 2026 domestic box office stands and how large the year-on-year gain could be. He argues the post-pandemic slump owed as much to fewer wide releases as to weaker demand.</description>
+<pubDate>Mon, 14 Dec 2026 07:09:43 +0000</pubDate>
+</item>
+<item>
+<title>Stormers player ratings v Bordeaux: Springbok in waiting leads gritty effort to avoid absolute battering</title>
+<link>https://www.planetrugby.com/news/stormers-player-ratings-v-bordeaux-springbok-in-waiting-leads-gritty-effort-to-avoid-absolute-battering</link>
+<guid isPermaLink="true">https://www.planetrugby.com/news/stormers-player-ratings-v-bordeaux-springbok-in-waiting-leads-gritty-effort-to-avoid-absolute-battering</guid>
+<category>South African Rugby</category>
+<source url="https://www.planetrugby.com/news/stormers-player-ratings-v-bordeaux-springbok-in-waiting-leads-gritty-effort-to-avoid-absolute-battering">Planet Rugby</source>
+<description>Player-by-player marks for the Stormers after their 31-17 Champions Cup defeat in Bordeaux on 13 December. The forwards and bench get credit for effort, while the set piece is judged a weak point.</description>
+<pubDate>Mon, 14 Dec 2026 07:09:43 +0000</pubDate>
+</item>
+<item>
+<title>Stormers pay the price for costly first-half errors in Bordeaux Champions Cup defeat</title>
+<link>https://iol.co.za/sport/rugby/urc/2026-12-13-stormers-pay-the-price-for-costly-first-half-errors-in-bordeaux-champions-cup-defeat/</link>
+<guid isPermaLink="true">https://iol.co.za/sport/rugby/urc/2026-12-13-stormers-pay-the-price-for-costly-first-half-errors-in-bordeaux-champions-cup-defeat/</guid>
+<category>South African Rugby</category>
+<source url="https://iol.co.za/sport/rugby/urc/2026-12-13-stormers-pay-the-price-for-costly-first-half-errors-in-bordeaux-champions-cup-defeat/">IOL</source>
+<description>Match analysis of the 31-17 loss to Bordeaux-Begles, tracing it to defensive lapses, handling errors and poor first-half decisions.</description>
+<pubDate>Mon, 14 Dec 2026 07:09:43 +0000</pubDate>
+</item>
+<item>
+<title>MASSIVE SHOCK: Bulls shock and surprise to pull off impressive win in Montpellier</title>
+<link>https://supersport.com/rugby/news/4ace3b6b-fa20-48e1-8d0c-a7b65f38e6f5/massive-upset-bulls-shock-and-surprise-to-pull-off-impressive-win-in-montpellier</link>
+<guid isPermaLink="true">https://supersport.com/rugby/news/4ace3b6b-fa20-48e1-8d0c-a7b65f38e6f5/massive-upset-bulls-shock-and-surprise-to-pull-off-impressive-win-in-montpellier</guid>
+<category>South African Rugby</category>
+<source url="https://supersport.com/rugby/news/4ace3b6b-fa20-48e1-8d0c-a7b65f38e6f5/massive-upset-bulls-shock-and-surprise-to-pull-off-impressive-win-in-montpellier">SuperSport</source>
+<description>Report on the much-changed Bulls side's 29-26 Champions Cup win away to Montpellier on 12 December, where a strong first half held up against a late fightback.</description>
+<pubDate>Mon, 14 Dec 2026 07:09:43 +0000</pubDate>
+</item>
+<item>
+<title>State of the URC: SA sides seek festive cheer</title>
+<link>https://www.sarugbymag.co.za/state-of-the-urc-sa-sides-seek-festive-cheer/</link>
+<guid isPermaLink="true">https://www.sarugbymag.co.za/state-of-the-urc-sa-sides-seek-festive-cheer/</guid>
+<category>South African Rugby</category>
+<source url="https://www.sarugbymag.co.za/state-of-the-urc-sa-sides-seek-festive-cheer/">SA Rugby magazine</source>
+<description>A look at the South African teams' form, standings and injuries ahead of the URC derbies on 19 December.</description>
+<pubDate>Mon, 14 Dec 2026 07:09:43 +0000</pubDate>
+</item>
+</channel>
 </rss>
